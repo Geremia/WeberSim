@@ -5,9 +5,6 @@ import bmesh #Blender mesh creation pkg
 import glob
 import os
 
-#change working dir.
-os.chdir("/home/alan/Documents/Weber n-body sim/")
-
 #function def:
 def fileNameToData(filepath):
      #import first data file:
