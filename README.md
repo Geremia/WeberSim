@@ -43,7 +43,7 @@ $$
 (and similarly for $y$- and $z$-components.) Lastly, velocity is updated:
 
 $$
-[v_i(n+1)]_x=[v_i(n)]_x+\sum_{j\ne i}^{N}[a_i(n+1)]_x\,\Delta t
+[v_i(n+1)]_x=[v_i(n)]_x+\sum_{j\ne i}^{N}[a_i(n+1)]_x\Delta t
 $$
 
 (and similarly for $y$- and $z$-components). Time then updates:
